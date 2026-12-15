@@ -1,0 +1,14 @@
+rank,person,accuracy,range_low,range_high,claims_merged,accuracy_all_claims_half_marks,accuracy_full_marks_only,marks,claims_all,partial,wrong,pending
+1,Gary Marcus,0.8075,0.6319,0.9111,29.0,0.8125,0.7,28.0,40.0,9.0,3.0,8.0
+2,Daniel Kokotajlo,0.6848,0.5679,0.7822,69.0,0.6736,0.5972,43.0,72.0,11.0,18.0,1.0
+3,Eli Lifland,0.6786,0.42,0.8602,14.0,0.6786,0.6429,9.0,14.0,1.0,4.0,1.0
+4,Elon Musk,0.2308,0.0818,0.5026,13.0,0.0909,0.0606,2.0,33.0,2.0,29.0,4.0
+Not ranked,Leopold Aschenbrenner,0.75,0.3006,0.9544,4.0,0.75,0.75,3.0,4.0,0.0,1.0,1.0
+Not ranked,Yann LeCun,0.7083,0.3316,0.9224,6.0,0.5556,0.4444,4.0,9.0,2.0,3.0,2.0
+Not ranked,Jacob Steinhardt,0.6667,0.2077,0.9385,3.0,0.6667,0.6667,2.0,3.0,0.0,1.0,1.0
+Not ranked,Ajeya Cotra,0.6667,0.2077,0.9385,3.0,0.6667,0.6667,2.0,3.0,0.0,1.0,4.0
+Not ranked,Geoffrey Hinton,0.625,0.2194,0.9081,4.0,0.625,0.5,2.0,4.0,1.0,1.0,3.0
+Not ranked,Eliezer Yudkowsky,0.5278,0.2048,0.829,6.0,0.35,0.3,3.0,10.0,1.0,6.0,1.0
+Not ranked,Scott Alexander,0.5,0.0945,0.9055,2.0,0.5,0.5,1.0,2.0,0.0,1.0,0.0
+Not ranked,Dario Amodei,0.25,0.0267,0.8021,2.0,0.1667,0.0,0.0,3.0,1.0,2.0,4.0
+Not ranked,Paul Christiano,0.0,0.0,0.7935,1.0,0.0,0.0,0.0,1.0,0.0,1.0,3.0
