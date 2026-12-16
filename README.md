@@ -79,6 +79,43 @@ Rob Toews is a partner at Radical Ventures and writes an AI column for Forbes. H
 
 The p(doom) column is each person's own stated probability of catastrophe from AI, with sources in `data/pdoom.csv`. Definitions and time horizons differ (extinction, takeover, or any very bad outcome), so the figures are not directly comparable, and they are not scored. "No figure found" means no public number turned up, not that the person has none.
 
+## Claims due by mid-June 2027
+
+These pending claims reach their deadline within six months of this snapshot (16 December 2026), so they can be graded in the next update. IDs match `data/ledger.csv`.
+
+### Due 31 December 2026
+
+| ID | Person | Claim | Made | Status on 16 December 2026 |
+|---|---|---|---|---|
+| C043 | [Gary Marcus](https://en.wikipedia.org/wiki/Gary_Marcus) | No AGI in 2026 (or 2027) | 2026 list | Not yet judged |
+| C044 | [Gary Marcus](https://en.wikipedia.org/wiki/Gary_Marcus) | Home humanoid robots stay mostly demos with little product | 2026 list | Not yet judged |
+| C045 | [Gary Marcus](https://en.wikipedia.org/wiki/Gary_Marcus) | No country takes a decisive lead in the generative AI race | 2026 list | Not yet judged |
+| C046 | [Gary Marcus](https://en.wikipedia.org/wiki/Gary_Marcus) | Work on new approaches such as world models and neurosymbolic AI escalates | 2026 list | Not yet judged |
+| C047 | [Gary Marcus](https://en.wikipedia.org/wiki/Gary_Marcus) | 2025 will be seen as the peak bubble year | 2026 list | Not yet judged |
+| C048 | [Gary Marcus](https://en.wikipedia.org/wiki/Gary_Marcus) | Backlash to generative AI and to radical deregulation escalates | 2026 list | Not yet judged |
+| C123 | [Elon Musk](https://en.wikipedia.org/wiki/Elon_Musk) | AI smarter than any human by end of 2026 | 2025 to 2026 | Two weeks left; no sign it has happened |
+| C155 | [Elon Musk](https://en.wikipedia.org/wiki/Elon_Musk) | Millions of Teslas driving fully autonomously in the second half of 2026 | 2025 | Two weeks left; Tesla runs fewer than 30 unsupervised robotaxis |
+| C156 | [Elon Musk](https://en.wikipedia.org/wiki/Elon_Musk) | Owners can add their own cars to the robotaxi fleet in 2026 | Jul 2025 | Not yet judged |
+| C157 | [Elon Musk](https://en.wikipedia.org/wiki/Elon_Musk) | Unsupervised FSD "widespread" in the US by end of 2026 | May 2026 | Two weeks left; on track to miss |
+| C165 | [Geoffrey Hinton](https://en.wikipedia.org/wiki/Geoffrey_Hinton) | AI will replace many more jobs in 2026 | Dec 2025 | Not yet judged |
+| C205 | Ajeya Cotra | 80%: AI makes a Steam-quality visual novel from one prompt by end of 2026 | Jan 2026 | Possibly met; she doubts it meets the strict criteria |
+| C206 | Ajeya Cotra | 80%: AI plans a 20-guest child's party end to end by end of 2026 | Jan 2026 | Unclear as of Aug 2026 |
+| C207 | Ajeya Cotra | 80%: AI makes a coherent 4-minute video by end of 2026 | Jan 2026 | Close, not clearly met as of Aug 2026 |
+| C208 | Ajeya Cotra | 20% each: five stretch tasks by end of 2026 (top Slay the Spire play, wedding planning, festival-quality film, 10-hour game, publishable math paper) | Jan 2026 | Mostly not met as of Aug 2026 |
+| C228 | [Sam Altman](https://en.wikipedia.org/wiki/Sam_Altman) | AI generating novel insights by 2026 | Sept 2024 | Not yet judged |
+| C299 | [Demis Hassabis](https://en.wikipedia.org/wiki/Demis_Hassabis) | Isomorphic Labs' first clinical trials by the end of 2026 | Jan 2026 | Not yet judged |
+| C334 | [Dwarkesh Patel](https://en.wikipedia.org/wiki/Dwarkesh_Patel) | Labs will probably release something in 2026 that they call continual learning | Dec 2025 | No major-lab release under that name found by mid-December |
+
+Gary Marcus's "no AGI in 2026" also covers 2027; only the 2026 half is due now.
+
+### Due in the first half of 2027
+
+| ID | Person | Claim | Made | Due | Status on 16 December 2026 |
+|---|---|---|---|---|---|
+| C170 | [Dario Amodei](https://en.wikipedia.org/wiki/Dario_Amodei) | AI will do most software engineers' work within 6 to 12 months | Jan 2026 | January 2027 | Not yet judged |
+| C277 | [Jack Clark](https://en.wikipedia.org/wiki/Jack_Clark_(AI)) | Powerful AI with intellectual capabilities matching or exceeding Nobel Prize winners in late 2026 or early 2027 | Mar 2025 | Early 2027 | Not yet judged |
+| C278 | [Jack Clark](https://en.wikipedia.org/wiki/Jack_Clark_(AI)) | AI will work with humans to make a Nobel Prize-winning discovery within 12 months | May 2026 | May 2027 | Not yet judged |
+
 ## What's in the repo
 
 | File | What it holds |
