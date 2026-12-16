@@ -127,6 +127,12 @@ def main():
             pdoom = {r["person"]: r["p_doom"] for r in csv.DictReader(f)}
     for o in result:
         o["p_doom"] = pdoom.get(o["person"], "")
+    # Wikipedia pages for the Markdown table, if data/wikipedia.csv exists.
+    wiki = {}
+    wiki_file = ROOT / "data" / "wikipedia.csv"
+    if wiki_file.exists():
+        with open(wiki_file, newline="", encoding="utf-8") as f:
+            wiki = {r["person"]: r["wikipedia"] for r in csv.DictReader(f)}
 
     cols = ["rank", "person", "accuracy", "range_low", "range_high", "claims_merged",
             "accuracy_all_claims_half_marks", "accuracy_full_marks_only",
@@ -141,7 +147,8 @@ def main():
         print("| Rank | Person | Accuracy | Plausible range (95%) | Claims (repeats merged) | p(doom), as stated |")
         print("|---|---|---|---|---|---|")
         for o in result:
-            print(f"| {o['rank']} | {o['person']} | {pct(o['accuracy'])} | "
+            name = f"[{o['person']}]({wiki[o['person']]})" if o['person'] in wiki else o['person']
+            print(f"| {o['rank']} | {name} | {pct(o['accuracy'])} | "
                   f"{rng(o)} | {o['claims_merged']:g} | {o['p_doom']} |")
     else:
         for o in result:

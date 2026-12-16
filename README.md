@@ -12,67 +12,67 @@ Only people with at least 10 scored claims (after merging repeated claims) are r
 
 | Rank | Person | Accuracy | Plausible range (95%) | Claims (repeats merged) | p(doom), as stated |
 |---|---|---|---|---|---|
-| 1 | Gary Marcus | 81% | 63% to 91% | 29 | About 3% (Jul 2025) |
-| 2 | Daniel Kokotajlo | 68% | 57% to 78% | 69 | 70% (2023); 70-80% (2025) |
+| 1 | [Gary Marcus](https://en.wikipedia.org/wiki/Gary_Marcus) | 81% | 63% to 91% | 29 | About 3% (Jul 2025) |
+| 2 | [Daniel Kokotajlo](https://en.wikipedia.org/wiki/Daniel_Kokotajlo) | 68% | 57% to 78% | 69 | 70% (2023); 70-80% (2025) |
 | 3 | Eli Lifland | 68% | 42% to 86% | 14 | 35% (2023) |
 | 4 | Rob Toews | 57% | 39% to 73% | 30 | No figure found |
-| 5 | Rodney Brooks | 55% | 27% to 80% | 10 | No figure found |
-| 6 | Mark Zuckerberg | 45% | 20% to 73% | 10 | No figure found |
-| 7 | Ray Kurzweil | 39% | 34% to 46% | 246 | No figure found |
-| 8 | Sam Altman | 35% | 15% to 63% | 12 | Won't give one: "very low", not zero |
-| 9 | Elon Musk | 23% | 8% to 50% | 13 | 10-20% |
-| Not ranked | Roman Yampolskiy | 100% | 21% to 100% | 1 | 99.9% within 100 years |
-| Not ranked | Stuart Russell | 100% | 34% to 100% | 2 | 50% (2025) |
-| Not ranked | Dwarkesh Patel | 100% | 21% to 100% | 1 | No figure found |
-| Not ranked | Leopold Aschenbrenner | 75% | 30% to 95% | 4 | No figure found |
-| Not ranked | Yann LeCun | 71% | 33% to 92% | 6 | Under 0.01%: "less likely than an asteroid" |
+| 5 | [Rodney Brooks](https://en.wikipedia.org/wiki/Rodney_Brooks) | 55% | 27% to 80% | 10 | No figure found |
+| 6 | [Mark Zuckerberg](https://en.wikipedia.org/wiki/Mark_Zuckerberg) | 45% | 20% to 73% | 10 | No figure found |
+| 7 | [Ray Kurzweil](https://en.wikipedia.org/wiki/Ray_Kurzweil) | 39% | 34% to 46% | 246 | No figure found |
+| 8 | [Sam Altman](https://en.wikipedia.org/wiki/Sam_Altman) | 35% | 15% to 63% | 12 | Won't give one: "very low", not zero |
+| 9 | [Elon Musk](https://en.wikipedia.org/wiki/Elon_Musk) | 23% | 8% to 50% | 13 | 10-20% |
+| Not ranked | [Roman Yampolskiy](https://en.wikipedia.org/wiki/Roman_Yampolskiy) | 100% | 21% to 100% | 1 | 99.9% within 100 years |
+| Not ranked | [Stuart Russell](https://en.wikipedia.org/wiki/Stuart_J._Russell) | 100% | 34% to 100% | 2 | 50% (2025) |
+| Not ranked | [Dwarkesh Patel](https://en.wikipedia.org/wiki/Dwarkesh_Patel) | 100% | 21% to 100% | 1 | No figure found |
+| Not ranked | [Leopold Aschenbrenner](https://en.wikipedia.org/wiki/Leopold_Aschenbrenner) | 75% | 30% to 95% | 4 | No figure found |
+| Not ranked | [Yann LeCun](https://en.wikipedia.org/wiki/Yann_LeCun) | 71% | 33% to 92% | 6 | Under 0.01%: "less likely than an asteroid" |
 | Not ranked | Jacob Steinhardt | 67% | 21% to 94% | 3 | No figure found |
 | Not ranked | Ajeya Cotra | 67% | 21% to 94% | 3 | No figure found |
-| Not ranked | Jensen Huang | 63% | 25% to 90% | 5 | 0% by 2030 |
-| Not ranked | Geoffrey Hinton | 63% | 22% to 91% | 4 | 10-20% |
-| Not ranked | Eliezer Yudkowsky | 53% | 20% to 83% | 6 | Over 95% |
-| Not ranked | Scott Alexander | 50% | 9% to 91% | 2 | 33% (2023) |
-| Not ranked | Demis Hassabis | 50% | 13% to 87% | 3 | Won't give one: "I don't have a p(doom) number" |
-| Not ranked | Mustafa Suleyman | 38% | 14% to 69% | 8 | No figure: called existential-risk talk "a completely bonkers distraction" (2023) |
-| Not ranked | Dario Amodei | 25% | 3% to 80% | 2 | 10-25% |
-| Not ranked | Ilya Sutskever | 14% | 3% to 46% | 9 | No figure found |
-| Not ranked | Paul Christiano | 0% | 0% to 79% | 1 | 46% (22% for AI takeover) |
-| Not ranked | Jack Clark |  | No claims scored yet | 0 | No figure: says a "non-zero chance of killing everyone" |
-| Not ranked | Jeff Bezos | 0% | 0% to 79% | 1 | No figure: says AI is "much more likely to help us and save us" than destroy us |
-| Not ranked | Nate Soares |  | No claims scored yet | 0 | Over 50% that no humans are left within 10 years if little is done (2026) |
-| Not ranked | Max Tegmark |  | No claims scored yet | 0 | Over 90% (Apr 2025) |
+| Not ranked | [Jensen Huang](https://en.wikipedia.org/wiki/Jensen_Huang) | 63% | 25% to 90% | 5 | 0% by 2030 |
+| Not ranked | [Geoffrey Hinton](https://en.wikipedia.org/wiki/Geoffrey_Hinton) | 63% | 22% to 91% | 4 | 10-20% |
+| Not ranked | [Eliezer Yudkowsky](https://en.wikipedia.org/wiki/Eliezer_Yudkowsky) | 53% | 20% to 83% | 6 | Over 95% |
+| Not ranked | [Scott Alexander](https://en.wikipedia.org/wiki/Slate_Star_Codex) | 50% | 9% to 91% | 2 | 33% (2023) |
+| Not ranked | [Demis Hassabis](https://en.wikipedia.org/wiki/Demis_Hassabis) | 50% | 13% to 87% | 3 | Won't give one: "I don't have a p(doom) number" |
+| Not ranked | [Mustafa Suleyman](https://en.wikipedia.org/wiki/Mustafa_Suleyman) | 38% | 14% to 69% | 8 | No figure: called existential-risk talk "a completely bonkers distraction" (2023) |
+| Not ranked | [Dario Amodei](https://en.wikipedia.org/wiki/Dario_Amodei) | 25% | 3% to 80% | 2 | 10-25% |
+| Not ranked | [Ilya Sutskever](https://en.wikipedia.org/wiki/Ilya_Sutskever) | 14% | 3% to 46% | 9 | No figure found |
+| Not ranked | [Paul Christiano](https://en.wikipedia.org/wiki/Paul_Christiano) | 0% | 0% to 79% | 1 | 46% (22% for AI takeover) |
+| Not ranked | [Jack Clark](https://en.wikipedia.org/wiki/Jack_Clark_(AI)) |  | No claims scored yet | 0 | No figure: says a "non-zero chance of killing everyone" |
+| Not ranked | [Jeff Bezos](https://en.wikipedia.org/wiki/Jeff_Bezos) | 0% | 0% to 79% | 1 | No figure: says AI is "much more likely to help us and save us" than destroy us |
+| Not ranked | [Nate Soares](https://en.wikipedia.org/wiki/Nate_Soares) |  | No claims scored yet | 0 | Over 50% that no humans are left within 10 years if little is done (2026) |
+| Not ranked | [Max Tegmark](https://en.wikipedia.org/wiki/Max_Tegmark) |  | No claims scored yet | 0 | Over 90% (Apr 2025) |
 
 Eli Lifland's claims are the same *AI 2027* claims credited to Kokotajlo (they co-wrote it), so his entry is not an independent record.
 
-Ray Kurzweil's record comes from two volunteer assessments of his 1999 book *The Age of Spiritual Machines* (172 predictions for 2009 and 105 for 2019), which covered technology broadly, not only AI. Those reviews rated each prediction on a five-point scale. Here "weakly true" counts as correct, "weakly false" as wrong, and undecided predictions are left out.
+[Ray Kurzweil](https://en.wikipedia.org/wiki/Ray_Kurzweil)'s record comes from two volunteer assessments of his 1999 book *The Age of Spiritual Machines* (172 predictions for 2009 and 105 for 2019), which covered technology broadly, not only AI. Those reviews rated each prediction on a five-point scale. Here "weakly true" counts as correct, "weakly false" as wrong, and undecided predictions are left out.
 
-Mark Zuckerberg's record is mostly his own forecasts about Meta and its products, so it partly measures how well Meta delivered. He has exactly the 10 merged claims needed to be ranked.
+[Mark Zuckerberg](https://en.wikipedia.org/wiki/Mark_Zuckerberg)'s record is mostly his own forecasts about Meta and its products, so it partly measures how well Meta delivered. He has exactly the 10 merged claims needed to be ranked.
 
-Jensen Huang has made few dated AI forecasts that have resolved yet: his scored claims are mostly about self-driving cars, chips and data-centre spending, and his AGI and doom forecasts are pending until 2028-30, so he is not ranked.
+[Jensen Huang](https://en.wikipedia.org/wiki/Jensen_Huang) has made few dated AI forecasts that have resolved yet: his scored claims are mostly about self-driving cars, chips and data-centre spending, and his AGI and doom forecasts are pending until 2028-30, so he is not ranked.
 
-Roman Yampolskiy's forecasts are almost all long-range (AGI by 2027, 99% unemployment by 2030, extinction risk), so only one of his claims can be scored so far.
+[Roman Yampolskiy](https://en.wikipedia.org/wiki/Roman_Yampolskiy)'s forecasts are almost all long-range (AGI by 2027, 99% unemployment by 2030, extinction risk), so only one of his claims can be scored so far.
 
-Jack Clark co-founded Anthropic, which makes Claude, the model that compiled this ledger. All his dated forecasts are from 2025-26 and still pending, so nothing about him is scored yet; the first ones resolve in 2027.
+[Jack Clark](https://en.wikipedia.org/wiki/Jack_Clark_(AI)) co-founded Anthropic, which makes Claude, the model that compiled this ledger. All his dated forecasts are from 2025-26 and still pending, so nothing about him is scored yet; the first ones resolve in 2027.
 
-Mustafa Suleyman runs Microsoft AI and co-founded DeepMind and Inflection; two of his scored claims are about the size of models that Inflection and the industry would train.
+[Mustafa Suleyman](https://en.wikipedia.org/wiki/Mustafa_Suleyman) runs Microsoft AI and co-founded DeepMind and Inflection; two of his scored claims are about the size of models that Inflection and the industry would train.
 
-Demis Hassabis co-founded DeepMind (owned by Google) and runs Isomorphic Labs. Most of his forecasts are about when AGI arrives and are still pending; his estimate has moved from "decades" (2016) to about 2030.
+[Demis Hassabis](https://en.wikipedia.org/wiki/Demis_Hassabis) co-founded DeepMind (owned by Google) and runs Isomorphic Labs. Most of his forecasts are about when AGI arrives and are still pending; his estimate has moved from "decades" (2016) to about 2030.
 
-Jeff Bezos founded Amazon and co-founded Project Prometheus, an AI lab. His one scored claim is about autonomous delivery drones; his other AI statements are long-range or have no date.
+[Jeff Bezos](https://en.wikipedia.org/wiki/Jeff_Bezos) founded Amazon and co-founded Project Prometheus, an AI lab. His one scored claim is about autonomous delivery drones; his other AI statements are long-range or have no date.
 
-Nate Soares is president of MIRI and co-wrote *If Anyone Builds It, Everyone Dies* with Eliezer Yudkowsky. His forecasts are conditional or long-range, so nothing about him can be scored yet.
+[Nate Soares](https://en.wikipedia.org/wiki/Nate_Soares) is president of MIRI and co-wrote *If Anyone Builds It, Everyone Dies* with Eliezer Yudkowsky. His forecasts are conditional or long-range, so nothing about him can be scored yet.
 
-Max Tegmark is an MIT physicist and president of the Future of Life Institute. He has issued few dated forecasts, so nothing about him can be scored yet.
+[Max Tegmark](https://en.wikipedia.org/wiki/Max_Tegmark) is an MIT physicist and president of the Future of Life Institute. He has issued few dated forecasts, so nothing about him can be scored yet.
 
-Stuart Russell is a Berkeley computer scientist and co-author of the standard AI textbook. Only two of his claims can be scored so far, both right; his big forecasts are long-range.
+[Stuart Russell](https://en.wikipedia.org/wiki/Stuart_J._Russell) is a Berkeley computer scientist and co-author of the standard AI textbook. Only two of his claims can be scored so far, both right; his big forecasts are long-range.
 
-Ilya Sutskever co-founded OpenAI, was its chief scientist and now runs Safe Superintelligence. Most of his scorable forecasts come from 2017 emails to Elon Musk made public in Musk v. Altman, and nearly all of them came too early.
+[Ilya Sutskever](https://en.wikipedia.org/wiki/Ilya_Sutskever) co-founded OpenAI, was its chief scientist and now runs Safe Superintelligence. Most of his scorable forecasts come from 2017 emails to Elon Musk made public in Musk v. Altman, and nearly all of them came too early.
 
-Dwarkesh Patel hosts the Dwarkesh Podcast. Most of his forecasts are dated bets that resolve between 2028 and 2045; the only one due so far, his bet against reliable do-your-taxes agents by the end of 2026, looks right.
+[Dwarkesh Patel](https://en.wikipedia.org/wiki/Dwarkesh_Patel) hosts the Dwarkesh Podcast. Most of his forecasts are dated bets that resolve between 2028 and 2045; the only one due so far, his bet against reliable do-your-taxes agents by the end of 2026, looks right.
 
 Rob Toews is a partner at Radical Ventures and writes an AI column for Forbes. He publishes ten AI predictions every December and grades them a year later; his lists for 2023, 2024 and 2025 are regraded here by Claude.
 
-Rodney Brooks is an MIT roboticist and co-founder of iRobot and Robust.AI. He made dated predictions on 1 January 2018 and reviews them every year; these are Claude's own grades. Where he said something would happen 'no earlier than' a year and it still hasn't, he gets half a mark.
+[Rodney Brooks](https://en.wikipedia.org/wiki/Rodney_Brooks) is an MIT roboticist and co-founder of iRobot and Robust.AI. He made dated predictions on 1 January 2018 and reviews them every year; these are Claude's own grades. Where he said something would happen 'no earlier than' a year and it still hasn't, he gets half a mark.
 
 The p(doom) column is each person's own stated probability of catastrophe from AI, with sources in `data/pdoom.csv`. Definitions and time horizons differ (extinction, takeover, or any very bad outcome), so the figures are not directly comparable, and they are not scored. "No figure found" means no public number turned up, not that the person has none.
 
@@ -81,6 +81,7 @@ The p(doom) column is each person's own stated probability of catastrophe from A
 | File | What it holds |
 |---|---|
 | `data/pdoom.csv` | Each person's stated p(doom), with a source link |
+| `data/wikipedia.csv` | Each person's Wikipedia page, used to link names in the table above |
 | `data/ledger.csv` | Every claim (380 rows): who made it, when, the verdict, the evidence, who graded it, and links to the prediction and the outcome |
 | `data/summary.csv` | Per-person scores, generated by the script |
 | `scripts/score.py` | Recomputes the scores from the ledger (Python 3, standard library only) |
