@@ -114,9 +114,18 @@ def main():
         rows = list(csv.DictReader(f))
     result = score(rows, args.min_claims)
 
+    # Each person's own stated p(doom), if data/pdoom.csv exists. Text, not scored.
+    pdoom = {}
+    pdoom_file = ROOT / "data" / "pdoom.csv"
+    if pdoom_file.exists():
+        with open(pdoom_file, newline="", encoding="utf-8") as f:
+            pdoom = {r["person"]: r["p_doom"] for r in csv.DictReader(f)}
+    for o in result:
+        o["p_doom"] = pdoom.get(o["person"], "")
+
     cols = ["rank", "person", "accuracy", "range_low", "range_high", "claims_merged",
             "accuracy_all_claims_half_marks", "accuracy_full_marks_only",
-            "marks", "claims_all", "partial", "wrong", "pending"]
+            "marks", "claims_all", "partial", "wrong", "pending", "p_doom"]
     with open(ROOT / "data" / "summary.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(cols)
@@ -124,11 +133,11 @@ def main():
             w.writerow([round(o[c], 4) if isinstance(o[c], float) else o[c] for c in cols])
 
     if args.markdown:
-        print("| Rank | Person | Accuracy | Plausible range (95%) | Claims (repeats merged) |")
-        print("|---|---|---|---|---|")
+        print("| Rank | Person | Accuracy | Plausible range (95%) | Claims (repeats merged) | p(doom), as stated |")
+        print("|---|---|---|---|---|---|")
         for o in result:
             print(f"| {o['rank']} | {o['person']} | {pct(o['accuracy'])} | "
-                  f"{pct(o['range_low'])} to {pct(o['range_high'])} | {o['claims_merged']:g} |")
+                  f"{pct(o['range_low'])} to {pct(o['range_high'])} | {o['claims_merged']:g} | {o['p_doom']} |")
     else:
         for o in result:
             print(f"{str(o['rank']):>10}  {o['person']:<22} {pct(o['accuracy']):>5}  "
