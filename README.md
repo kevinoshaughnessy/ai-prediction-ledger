@@ -19,8 +19,8 @@ Only people with at least 10 scored claims (after merging repeated claims) are r
 | 5 | Rob Toews | 57% | 39% to 73% | 30 | No figure found |
 | 6 | [Rodney Brooks](https://en.wikipedia.org/wiki/Rodney_Brooks) | 55% | 27% to 80% | 10 | No figure found |
 | 7 | [Mark Zuckerberg](https://en.wikipedia.org/wiki/Mark_Zuckerberg) | 45% | 20% to 73% | 10 | No figure found |
-| 8 | [Ray Kurzweil](https://en.wikipedia.org/wiki/Ray_Kurzweil) | 39% | 34% to 46% | 246 | No figure found |
-| 9 | [Sam Altman](https://en.wikipedia.org/wiki/Sam_Altman) | 35% | 15% to 63% | 12 | Won't give one: "very low", not zero |
+| 8 | [Sam Altman](https://en.wikipedia.org/wiki/Sam_Altman) | 40% | 19% to 66% | 13 | Won't give one: "very low", not zero |
+| 9 | [Ray Kurzweil](https://en.wikipedia.org/wiki/Ray_Kurzweil) | 39% | 34% to 46% | 246 | No figure found |
 | 10 | [Elon Musk](https://en.wikipedia.org/wiki/Elon_Musk) | 23% | 8% to 50% | 13 | 10-20% |
 | Not ranked | [Roman Yampolskiy](https://en.wikipedia.org/wiki/Roman_Yampolskiy) | 100% | 21% to 100% | 1 | 99.9% within 100 years |
 | Not ranked | [Stuart Russell](https://en.wikipedia.org/wiki/Stuart_J._Russell) | 100% | 34% to 100% | 2 | 50% (2025) |
@@ -102,7 +102,6 @@ These pending claims reach their deadline within six months of this snapshot (16
 | C206 | Ajeya Cotra | 80%: AI plans a 20-guest child's party end to end by end of 2026 | Jan 2026 | Unclear as of Aug 2026 |
 | C207 | Ajeya Cotra | 80%: AI makes a coherent 4-minute video by end of 2026 | Jan 2026 | Close, not clearly met as of Aug 2026 |
 | C208 | Ajeya Cotra | 20% each: five stretch tasks by end of 2026 (top Slay the Spire play, wedding planning, festival-quality film, 10-hour game, publishable math paper) | Jan 2026 | Mostly not met as of Aug 2026 |
-| C228 | [Sam Altman](https://en.wikipedia.org/wiki/Sam_Altman) | AI generating novel insights by 2026 | Sept 2024 | Not yet judged |
 | C299 | [Demis Hassabis](https://en.wikipedia.org/wiki/Demis_Hassabis) | Isomorphic Labs' first clinical trials by the end of 2026 | Jan 2026 | Not yet judged |
 | C334 | [Dwarkesh Patel](https://en.wikipedia.org/wiki/Dwarkesh_Patel) | Labs will probably release something in 2026 that they call continual learning | Dec 2025 | No major-lab release under that name found by mid-December |
 
