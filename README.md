@@ -162,7 +162,7 @@ Treat the ranking with care: it doesn't fairly measure forecasting skill.
 - **Merging repeats and grading partial credit are judgment calls.** Both are recorded openly in the ledger so they can be challenged.
 - **Only near-term claims can be scored.** People whose main claims are about the long run are judged on side bets.
 - **Grading is mixed.** Some verdicts come from independent reviewers or prediction markets. Many are labelled "Claude, this review" (see the disclosure below).
-- **The scope is loose.** Musk's record is mostly Tesla self-driving promises, Kurzweil's covers technology in general, Altman, Zuckerberg and Suleyman run AI companies, Huang sells the chips, and Marcus and LeCun are AI sceptics rather than safety researchers.
+- **The scope is loose.** Musk's record is mostly Tesla self-driving promises, Kurzweil's covers technology in general, Altman, Zuckerberg and Suleyman run AI companies, Huang sells the chips, and Marcus and LeCun are critics of today's language-model approach (LeCun also dismisses AI extinction risk) rather than safety researchers.
 
 ## Contributing
 
