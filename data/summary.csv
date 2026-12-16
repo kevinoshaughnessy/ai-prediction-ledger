@@ -1,5 +1,5 @@
 rank,person,accuracy,range_low,range_high,claims_merged,accuracy_all_claims_half_marks,accuracy_full_marks_only,marks,claims_all,partial,wrong,pending,p_doom
-1,Gary Marcus,0.8139,0.6424,0.9141,30.0,0.8171,0.7073,29.0,41.0,9.0,3.0,7.0,About 3% (Jul 2025)
+1,Gary Marcus,0.7876,0.6165,0.8954,31.0,0.7976,0.6905,29.0,42.0,9.0,4.0,7.0,About 3% (Jul 2025)
 2,Zhou Hongyi,0.6875,0.444,0.8584,16.0,0.6875,0.5,8.0,16.0,6.0,2.0,0.0,No figure found
 3,Daniel Kokotajlo,0.6848,0.5679,0.7822,69.0,0.6736,0.5972,43.0,72.0,11.0,18.0,1.0,70% (2023); 70-80% (2025)
 4,Eli Lifland,0.6786,0.42,0.8602,14.0,0.6786,0.6429,9.0,14.0,1.0,4.0,1.0,35% (2023)

@@ -12,7 +12,7 @@ Only people with at least 10 scored claims (after merging repeated claims) are r
 
 | Rank | Person | Accuracy | Plausible range (95%) | Claims (repeats merged) | p(doom), as stated |
 |---|---|---|---|---|---|
-| 1 | [Gary Marcus](https://en.wikipedia.org/wiki/Gary_Marcus) | 81% | 64% to 91% | 30 | About 3% (Jul 2025) |
+| 1 | [Gary Marcus](https://en.wikipedia.org/wiki/Gary_Marcus) | 79% | 62% to 90% | 31 | About 3% (Jul 2025) |
 | 2 | [Zhou Hongyi](https://en.wikipedia.org/wiki/Zhou_Hongyi) | 69% | 44% to 86% | 16 | No figure found |
 | 3 | [Daniel Kokotajlo](https://en.wikipedia.org/wiki/Daniel_Kokotajlo) | 68% | 57% to 78% | 69 | 70% (2023); 70-80% (2025) |
 | 4 | Eli Lifland | 68% | 42% to 86% | 14 | 35% (2023) |
