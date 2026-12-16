@@ -8,6 +8,7 @@ rank,person,accuracy,range_low,range_high,claims_merged,accuracy_all_claims_half
 7,Elon Musk,0.2308,0.0818,0.5026,13.0,0.0909,0.0606,2.0,33.0,2.0,29.0,4.0,10-20%
 Not ranked,Roman Yampolskiy,1.0,0.2065,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,4.0,99.9% within 100 years
 Not ranked,Stuart Russell,1.0,0.3424,1.0,2.0,1.0,1.0,2.0,2.0,0.0,0.0,2.0,50% (2025)
+Not ranked,Dwarkesh Patel,1.0,0.2065,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,7.0,No figure found
 Not ranked,Leopold Aschenbrenner,0.75,0.3006,0.9544,4.0,0.75,0.75,3.0,4.0,0.0,1.0,1.0,No figure found
 Not ranked,Yann LeCun,0.7083,0.3316,0.9224,6.0,0.5556,0.4444,4.0,9.0,2.0,3.0,2.0,"Under 0.01%: ""less likely than an asteroid"""
 Not ranked,Jacob Steinhardt,0.6667,0.2077,0.9385,3.0,0.6667,0.6667,2.0,3.0,0.0,1.0,1.0,No figure found
