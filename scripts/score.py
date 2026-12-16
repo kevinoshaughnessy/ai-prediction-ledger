@@ -104,6 +104,11 @@ def pct(x):
     return "" if x != x else f"{math.floor(x * 100 + 0.5)}%"
 
 
+def rng(o):
+    lo, hi = pct(o["range_low"]), pct(o["range_high"])
+    return f"{lo} to {hi}" if lo else "No claims scored yet"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--min-claims", type=float, default=10)
@@ -137,7 +142,7 @@ def main():
         print("|---|---|---|---|---|---|")
         for o in result:
             print(f"| {o['rank']} | {o['person']} | {pct(o['accuracy'])} | "
-                  f"{pct(o['range_low'])} to {pct(o['range_high'])} | {o['claims_merged']:g} | {o['p_doom']} |")
+                  f"{rng(o)} | {o['claims_merged']:g} | {o['p_doom']} |")
     else:
         for o in result:
             print(f"{str(o['rank']):>10}  {o['person']:<22} {pct(o['accuracy']):>5}  "
