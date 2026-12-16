@@ -25,10 +25,10 @@ Only people with at least 10 scored claims (after merging repeated claims) are r
 | Not ranked | [Roman Yampolskiy](https://en.wikipedia.org/wiki/Roman_Yampolskiy) | 100% | 21% to 100% | 1 | 99.9% within 100 years |
 | Not ranked | [Stuart Russell](https://en.wikipedia.org/wiki/Stuart_J._Russell) | 100% | 34% to 100% | 2 | 50% (2025) |
 | Not ranked | [Dwarkesh Patel](https://en.wikipedia.org/wiki/Dwarkesh_Patel) | 100% | 21% to 100% | 1 | No figure found |
+| Not ranked | Ajeya Cotra | 79% | 42% to 95% | 7 | No figure found |
 | Not ranked | [Leopold Aschenbrenner](https://en.wikipedia.org/wiki/Leopold_Aschenbrenner) | 75% | 30% to 95% | 4 | No figure found |
 | Not ranked | [Yann LeCun](https://en.wikipedia.org/wiki/Yann_LeCun) | 71% | 33% to 92% | 6 | Under 0.01%: "less likely than an asteroid" |
 | Not ranked | Jacob Steinhardt | 67% | 21% to 94% | 3 | No figure found |
-| Not ranked | Ajeya Cotra | 67% | 21% to 94% | 3 | No figure found |
 | Not ranked | [Jensen Huang](https://en.wikipedia.org/wiki/Jensen_Huang) | 63% | 25% to 90% | 5 | 0% by 2030 |
 | Not ranked | [Geoffrey Hinton](https://en.wikipedia.org/wiki/Geoffrey_Hinton) | 63% | 22% to 91% | 4 | 10-20% |
 | Not ranked | [Eliezer Yudkowsky](https://en.wikipedia.org/wiki/Eliezer_Yudkowsky) | 53% | 20% to 83% | 6 | Over 95% |
@@ -97,10 +97,6 @@ These pending claims reach their deadline within six months of this snapshot (16
 | C156 | [Elon Musk](https://en.wikipedia.org/wiki/Elon_Musk) | Owners can add their own cars to the robotaxi fleet in 2026 | Jul 2025 | Not yet judged |
 | C157 | [Elon Musk](https://en.wikipedia.org/wiki/Elon_Musk) | Unsupervised FSD "widespread" in the US by end of 2026 | May 2026 | Two weeks left; on track to miss |
 | C165 | [Geoffrey Hinton](https://en.wikipedia.org/wiki/Geoffrey_Hinton) | AI will replace many more jobs in 2026 | Dec 2025 | Not yet judged |
-| C205 | Ajeya Cotra | 80%: AI makes a Steam-quality visual novel from one prompt by end of 2026 | Jan 2026 | Possibly met; she doubts it meets the strict criteria |
-| C206 | Ajeya Cotra | 80%: AI plans a 20-guest child's party end to end by end of 2026 | Jan 2026 | Unclear as of Aug 2026 |
-| C207 | Ajeya Cotra | 80%: AI makes a coherent 4-minute video by end of 2026 | Jan 2026 | Close, not clearly met as of Aug 2026 |
-| C208 | Ajeya Cotra | 20% each: five stretch tasks by end of 2026 (top Slay the Spire play, wedding planning, festival-quality film, 10-hour game, publishable math paper) | Jan 2026 | Mostly not met as of Aug 2026 |
 | C299 | [Demis Hassabis](https://en.wikipedia.org/wiki/Demis_Hassabis) | Isomorphic Labs' first clinical trials by the end of 2026 | Jan 2026 | Not yet judged |
 | C334 | [Dwarkesh Patel](https://en.wikipedia.org/wiki/Dwarkesh_Patel) | Labs will probably release something in 2026 that they call continual learning | Dec 2025 | No major-lab release under that name found by mid-December |
 
