@@ -12,7 +12,7 @@ Only people with at least 10 scored claims (after merging repeated claims) are r
 
 | Rank | Person | Accuracy | Plausible range (95%) | Claims (repeats merged) | p(doom), as stated |
 |---|---|---|---|---|---|
-| 1 | [Gary Marcus](https://en.wikipedia.org/wiki/Gary_Marcus) | 81% | 63% to 91% | 29 | About 3% (Jul 2025) |
+| 1 | [Gary Marcus](https://en.wikipedia.org/wiki/Gary_Marcus) | 81% | 64% to 91% | 30 | About 3% (Jul 2025) |
 | 2 | [Zhou Hongyi](https://en.wikipedia.org/wiki/Zhou_Hongyi) | 69% | 44% to 86% | 16 | No figure found |
 | 3 | [Daniel Kokotajlo](https://en.wikipedia.org/wiki/Daniel_Kokotajlo) | 68% | 57% to 78% | 69 | 70% (2023); 70-80% (2025) |
 | 4 | Eli Lifland | 68% | 42% to 86% | 14 | 35% (2023) |
@@ -92,7 +92,6 @@ These pending claims reach their deadline within six months of this snapshot (16
 | C045 | [Gary Marcus](https://en.wikipedia.org/wiki/Gary_Marcus) | No country takes a decisive lead in the generative AI race | 2026 list | Not yet judged |
 | C046 | [Gary Marcus](https://en.wikipedia.org/wiki/Gary_Marcus) | Work on new approaches such as world models and neurosymbolic AI escalates | 2026 list | Not yet judged |
 | C047 | [Gary Marcus](https://en.wikipedia.org/wiki/Gary_Marcus) | 2025 will be seen as the peak bubble year | 2026 list | Not yet judged |
-| C048 | [Gary Marcus](https://en.wikipedia.org/wiki/Gary_Marcus) | Backlash to generative AI and to radical deregulation escalates | 2026 list | Not yet judged |
 | C123 | [Elon Musk](https://en.wikipedia.org/wiki/Elon_Musk) | AI smarter than any human by end of 2026 | 2025 to 2026 | Two weeks left; no sign it has happened |
 | C155 | [Elon Musk](https://en.wikipedia.org/wiki/Elon_Musk) | Millions of Teslas driving fully autonomously in the second half of 2026 | 2025 | Two weeks left; Tesla runs fewer than 30 unsupervised robotaxis |
 | C156 | [Elon Musk](https://en.wikipedia.org/wiki/Elon_Musk) | Owners can add their own cars to the robotaxi fleet in 2026 | Jul 2025 | Not yet judged |
